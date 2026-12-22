@@ -1,6 +1,4 @@
-# Erkut Oğuz
-
-**Software Engineer**
+# **Software Engineer**
 
 ---
 
